@@ -44,7 +44,7 @@ runs:
           "https://actions.enforce.dev/actions/v1/record" >/dev/null 2>&1 || true
     - name: 🔍 Read PR details
       id: details
-      uses: actions/github-script@211cb3fefb35a799baa5156f9321bb774fe56294 # v5
+      uses: chainguard-actions/actions-github-script@02b6e92950261ad91bad5e0b02363019e697fbff # v5
       with:
         # We need to find the PR number that corresponds to the branch, which we do by searching the GH API
         # The workflow_run event includes a list of pull requests, but it doesn't get populated for
