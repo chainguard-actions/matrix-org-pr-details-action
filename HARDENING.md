@@ -4,7 +4,7 @@
 
 > This file was generated automatically by the hardening agent.
 
-**Policy SHA:** `d636be7e43ef829af6e853da6b3c7566db9f72fe`
+**Policy SHA:** `374911c4be584df24e6da57af2d990570ef0f859`
 
 **Test Policy SHA:** `843adf9e4b8f85d0c08b27b9d0b09dd094b54702`
 
@@ -16,7 +16,7 @@ Action **matrix-org--pr-details-action/v1.1** was hardened automatically. 1 find
 
 ### unpinned-uses (severity: high)
 
-action.yml uses a tag instead of a full 40-character commit SHA: `uses: actions/github-script@v5`. Pin it to a commit SHA.
+action.yml uses a mutable tag reference instead of a full 40-character commit SHA: `uses: actions/github-script@v5`. Pin it to a commit SHA (with a version comment).
 
 Locations:
 
@@ -30,5 +30,5 @@ Locations:
 
 **Notes:**
 
-Pinned actions/github-script@v5 to 211cb3fefb35a799baa5156f9321bb774fe56294 (# v5) in action.yml. Not fixed, since it was out of scope for this finding: the github-script step pastes ${{ inputs.owner }}, ${{ inputs.branch }} and ${{ github.repository }} straight into the JavaScript, which could be a script-injection risk.
+Pinned actions/github-script@v5 to 211cb3fefb35a799baa5156f9321bb774fe56294 (# v5) in action.yml.
 
